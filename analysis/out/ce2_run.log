@@ -1,0 +1,9 @@
+iter 0: best this iter 0.7924 {'oos': 0.7702733227919585, 'warm_g': 0.7926360966794669, 'warm_r': 0.8242602213688728, 'warm_g7': 0.8095507738769346, 'warm_g13': 0.7653691275167785}  (start cfg 0.7924) overall best 0.7924
+   mu {'alpha_old': 0.396, 'alpha_fresh': 0.297, 'w_gap': 0.164, 'w_height': -0.017, 'w_same': -0.071, 'tail': 0.137, 'short_h': 51.763, 'w_reloc': 0.305}
+iter 1: best this iter 0.7856 {'oos': 0.7589789925457421, 'warm_g': 0.7876665913711317, 'warm_r': 0.8195166026654619, 'warm_g7': 0.8010570026425066, 'warm_g13': 0.7605369127516779}  (start cfg 0.7924) overall best 0.7856
+   mu {'alpha_old': 0.353, 'alpha_fresh': 0.256, 'w_gap': 0.208, 'w_height': -0.016, 'w_same': -0.07, 'tail': 0.142, 'short_h': 44.899, 'w_reloc': 0.282}
+iter 2: best this iter 0.7856 {'oos': 0.7589789925457421, 'warm_g': 0.7876665913711317, 'warm_r': 0.8195166026654619, 'warm_g7': 0.8010570026425066, 'warm_g13': 0.7605369127516779}  (start cfg 0.7856) overall best 0.7856
+   mu {'alpha_old': 0.359, 'alpha_fresh': 0.271, 'w_gap': 0.21, 'w_height': -0.015, 'w_same': -0.057, 'tail': 0.127, 'short_h': 45.69, 'w_reloc': 0.31}
+iter 3: best this iter 0.7806 {'oos': 0.7657555906934719, 'warm_g': 0.7695956629771854, 'warm_r': 0.8136435509374295, 'warm_g7': 0.8004907512268781, 'warm_g13': 0.7532885906040269}  (start cfg 0.7856) overall best 0.7806
+   mu {'alpha_old': 0.335, 'alpha_fresh': 0.277, 'w_gap': 0.206, 'w_height': -0.015, 'w_same': -0.051, 'tail': 0.147, 'short_h': 44.065, 'w_reloc': 0.276}
+BEST {"alpha_old": 0.32272934876339127, "alpha_fresh": 0.3307635255989868, "w_gap": 0.17582308049616183, "w_height": -0.016728414169656917, "w_same": -0.045038744913018285, "tail": 0.13727793745903555, "short_h": 38.268112874072635, "w_reloc": 0.23614968442511916} 0.7805548292877983

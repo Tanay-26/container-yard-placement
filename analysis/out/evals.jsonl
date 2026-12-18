@@ -1,0 +1,83 @@
+{"set": "oos", "seed": 0, "rpr": 0.9107747910548905, "res": 4032, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 97.8, "name": "base", "cfg": {}}
+{"set": "oos", "seed": 1, "rpr": 0.9049017393268579, "res": 4006, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 97.8, "name": "base", "cfg": {}}
+{"set": "oos", "seed": 2, "rpr": 0.9062570589564038, "res": 4012, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 98.2, "name": "base", "cfg": {}}
+{"set": "oos", "seed": 3, "rpr": 0.9021911000677659, "res": 3994, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 98.0, "name": "base", "cfg": {}}
+{"set": "warm_g", "seed": 0, "rpr": 0.8832166252541225, "res": 3910, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 44.7, "name": "base", "cfg": {}}
+{"set": "warm_g", "seed": 1, "rpr": 0.8861531511181387, "res": 3923, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 43.9, "name": "base", "cfg": {}}
+{"set": "warm_g", "seed": 2, "rpr": 0.8949627287101874, "res": 3962, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 44.6, "name": "base", "cfg": {}}
+{"set": "warm_g", "seed": 3, "rpr": 0.8888637903772306, "res": 3935, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 44.6, "name": "base", "cfg": {}}
+{"set": "warm_r", "seed": 0, "rpr": 0.9155184097583013, "res": 4053, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 41.6, "name": "base", "cfg": {}}
+{"set": "warm_r", "seed": 1, "rpr": 0.9186808222272419, "res": 4067, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 41.4, "name": "base", "cfg": {}}
+{"set": "warm_r", "seed": 2, "rpr": 0.9227467811158798, "res": 4085, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 34.5, "name": "base", "cfg": {}}
+{"set": "warm_r", "seed": 3, "rpr": 0.9164219561779986, "res": 4057, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 34.4, "name": "base", "cfg": {}}
+{"set": "full11", "seed": 0, "rpr": 0.8484300880957759, "res": 3756, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 53.3, "name": "base_full11", "cfg": {}}
+{"set": "oos", "seed": 0, "rpr": 0.8335215721707703, "res": 3690, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 69.3, "name": "base_fix", "cfg": {}}
+{"set": "oos", "seed": 1, "rpr": 0.8165800768014456, "res": 3615, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 69.1, "name": "base_fix", "cfg": {}}
+{"set": "warm_g", "seed": 0, "rpr": 0.8265190874181161, "res": 3659, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 34.5, "name": "base_fix", "cfg": {}}
+{"set": "warm_g", "seed": 1, "rpr": 0.8215495821097809, "res": 3637, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 34.1, "name": "base_fix", "cfg": {}}
+{"set": "warm_r", "seed": 0, "rpr": 0.8529478201942625, "res": 3776, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 32.6, "name": "base_fix", "cfg": {}}
+{"set": "warm_r", "seed": 1, "rpr": 0.8599503049469166, "res": 3807, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 32.9, "name": "base_fix", "cfg": {}}
+{"set": "warm_g", "seed": 0, "rpr": 0.8233566749491755, "res": 3645, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 32.8, "name": "hist", "cfg": {"history_events": ["data/train/events.jsonl"]}}
+{"set": "warm_g", "seed": 1, "rpr": 0.827874407047662, "res": 3665, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 33.0, "name": "hist", "cfg": {"history_events": ["data/train/events.jsonl"]}}
+{"set": "warm_r", "seed": 0, "rpr": 0.8615315111813869, "res": 3814, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 30.5, "name": "hist", "cfg": {"history_events": ["data/train/events.jsonl"]}}
+{"set": "warm_r", "seed": 1, "rpr": 0.8649198102552519, "res": 3829, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 30.9, "name": "hist", "cfg": {"history_events": ["data/train/events.jsonl"]}}
+{"set": "full", "seed": 0, "rpr": 0.6562163221318703, "res": 6698, "n": 10207, "viol": 0, "err": 0, "fallbacks": 0, "sec": 70.7, "name": "ghostA1", "cfg": {"alpha_ghost": 1.0}}
+{"set": "oos", "seed": 0, "rpr": 0.827874407047662, "res": 3665, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 70.3, "name": "ghostA1", "cfg": {"alpha_ghost": 1.0}}
+{"set": "warm_g", "seed": 0, "rpr": 0.8253896543934944, "res": 3654, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 35.1, "name": "ghostA1", "cfg": {"alpha_ghost": 1.0}}
+{"set": "warm_g", "seed": 0, "rpr": 0.8439123559972893, "res": 3736, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 28.2, "name": "hist_ag1", "cfg": {"history_events": ["data/train/events.jsonl"], "alpha_ghost": 1.0}}
+{"set": "warm_g", "seed": 1, "rpr": 0.8366839846397108, "res": 3704, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 28.1, "name": "hist_ag1", "cfg": {"history_events": ["data/train/events.jsonl"], "alpha_ghost": 1.0}}
+{"set": "warm_r", "seed": 0, "rpr": 0.8710187485882087, "res": 3856, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 26.2, "name": "hist_ag1", "cfg": {"history_events": ["data/train/events.jsonl"], "alpha_ghost": 1.0}}
+{"set": "warm_r", "seed": 1, "rpr": 0.8674045629094195, "res": 3840, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 26.5, "name": "hist_ag1", "cfg": {"history_events": ["data/train/events.jsonl"], "alpha_ghost": 1.0}}
+{"set": "warm_g", "seed": 0, "rpr": 0.8427829229726678, "res": 3731, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 31.1, "name": "hist_ag2", "cfg": {"history_events": ["data/train/events.jsonl"], "alpha_ghost": 2.0}}
+{"set": "warm_g", "seed": 1, "rpr": 0.846397108651457, "res": 3747, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 31.0, "name": "hist_ag2", "cfg": {"history_events": ["data/train/events.jsonl"], "alpha_ghost": 2.0}}
+{"set": "warm_r", "seed": 0, "rpr": 0.8773435735260899, "res": 3884, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 29.3, "name": "hist_ag2", "cfg": {"history_events": ["data/train/events.jsonl"], "alpha_ghost": 2.0}}
+{"set": "warm_r", "seed": 1, "rpr": 0.8800542127851818, "res": 3896, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 29.2, "name": "hist_ag2", "cfg": {"history_events": ["data/train/events.jsonl"], "alpha_ghost": 2.0}}
+{"set": "warm_g", "seed": 0, "rpr": 0.8242602213688728, "res": 3649, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 34.8, "name": "hist_ag0", "cfg": {"history_events": ["data/train/events.jsonl"], "alpha_ghost": 0.1}}
+{"set": "warm_g", "seed": 1, "rpr": 0.8378134176643325, "res": 3709, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 34.9, "name": "hist_ag0", "cfg": {"history_events": ["data/train/events.jsonl"], "alpha_ghost": 0.1}}
+{"set": "warm_r", "seed": 0, "rpr": 0.8685339959340411, "res": 3845, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 32.9, "name": "hist_ag0", "cfg": {"history_events": ["data/train/events.jsonl"], "alpha_ghost": 0.1}}
+{"set": "warm_r", "seed": 1, "rpr": 0.8590467585272193, "res": 3803, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 33.1, "name": "hist_ag0", "cfg": {"history_events": ["data/train/events.jsonl"], "alpha_ghost": 0.1}}
+{"set": "oos", "seed": 0, "rpr": 0.8335215721707703, "res": 3690, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 70.6, "name": "S1_overdue", "cfg": {"overdue_stage": true}}
+{"set": "oos", "seed": 1, "rpr": 0.8165800768014456, "res": 3615, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 70.5, "name": "S1_overdue", "cfg": {"overdue_stage": true}}
+{"set": "warm_g", "seed": 0, "rpr": 0.8265190874181161, "res": 3659, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 34.5, "name": "S1_overdue", "cfg": {"overdue_stage": true}}
+{"set": "warm_g", "seed": 1, "rpr": 0.8215495821097809, "res": 3637, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 34.0, "name": "S1_overdue", "cfg": {"overdue_stage": true}}
+{"set": "warm_r", "seed": 0, "rpr": 0.8529478201942625, "res": 3776, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 32.4, "name": "S1_overdue", "cfg": {"overdue_stage": true}}
+{"set": "warm_r", "seed": 1, "rpr": 0.8599503049469166, "res": 3807, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 32.6, "name": "S1_overdue", "cfg": {"overdue_stage": true}}
+{"set": "oos", "seed": 0, "rpr": 0.8364580980347865, "res": 3703, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 96.5, "name": "S2_online", "cfg": {"online_later": 200}}
+{"set": "oos", "seed": 1, "rpr": 0.8287779534673594, "res": 3669, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 95.9, "name": "S2_online", "cfg": {"online_later": 200}}
+{"set": "warm_g", "seed": 0, "rpr": 0.8251637677885701, "res": 3653, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 49.9, "name": "S2_online", "cfg": {"online_later": 200}}
+{"set": "warm_g", "seed": 1, "rpr": 0.8247119945787215, "res": 3651, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 49.4, "name": "S2_online", "cfg": {"online_later": 200}}
+{"set": "warm_r", "seed": 0, "rpr": 0.8576914388976734, "res": 3797, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 46.6, "name": "S2_online", "cfg": {"online_later": 200}}
+{"set": "warm_r", "seed": 1, "rpr": 0.8646939236503275, "res": 3828, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 46.5, "name": "S2_online", "cfg": {"online_later": 200}}
+{"set": "oos", "seed": 0, "rpr": 0.8364580980347865, "res": 3703, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 90.1, "name": "S12", "cfg": {"overdue_stage": true, "online_later": 200}}
+{"set": "oos", "seed": 1, "rpr": 0.8287779534673594, "res": 3669, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 89.2, "name": "S12", "cfg": {"overdue_stage": true, "online_later": 200}}
+{"set": "warm_g", "seed": 0, "rpr": 0.8251637677885701, "res": 3653, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 47.6, "name": "S12", "cfg": {"overdue_stage": true, "online_later": 200}}
+{"set": "warm_g", "seed": 1, "rpr": 0.8247119945787215, "res": 3651, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 47.8, "name": "S12", "cfg": {"overdue_stage": true, "online_later": 200}}
+{"set": "warm_r", "seed": 0, "rpr": 0.8576914388976734, "res": 3797, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 44.9, "name": "S12", "cfg": {"overdue_stage": true, "online_later": 200}}
+{"set": "warm_r", "seed": 1, "rpr": 0.8646939236503275, "res": 3828, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 45.0, "name": "S12", "cfg": {"overdue_stage": true, "online_later": 200}}
+{"set": "oos", "seed": 0, "rpr": 0.8335215721707703, "res": 3690, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 80.9, "name": "fixT0", "cfg": {}}
+{"set": "oos", "seed": 1, "rpr": 0.8165800768014456, "res": 3615, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 80.4, "name": "fixT0", "cfg": {}}
+{"set": "warm_g", "seed": 0, "rpr": 0.8285520668624351, "res": 3668, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 41.8, "name": "fixT0", "cfg": {}}
+{"set": "warm_g", "seed": 1, "rpr": 0.8314885927264514, "res": 3681, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 42.1, "name": "fixT0", "cfg": {}}
+{"set": "warm_r", "seed": 0, "rpr": 0.8570137790829003, "res": 3794, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 39.6, "name": "fixT0", "cfg": {}}
+{"set": "warm_r", "seed": 1, "rpr": 0.8683081093291167, "res": 3844, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 39.4, "name": "fixT0", "cfg": {}}
+{"set": "oos", "seed": 0, "rpr": 0.8335215721707703, "res": 3690, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 87.9, "name": "fixT0_S1", "cfg": {"overdue_stage": true}}
+{"set": "oos", "seed": 1, "rpr": 0.8165800768014456, "res": 3615, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 87.8, "name": "fixT0_S1", "cfg": {"overdue_stage": true}}
+{"set": "warm_g", "seed": 0, "rpr": 0.817483623221143, "res": 3619, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 46.4, "name": "fixT0_S1", "cfg": {"overdue_stage": true}}
+{"set": "warm_g", "seed": 1, "rpr": 0.8186130562457646, "res": 3624, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 46.4, "name": "fixT0_S1", "cfg": {"overdue_stage": true}}
+{"set": "warm_r", "seed": 0, "rpr": 0.8445900158120624, "res": 3739, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 43.6, "name": "fixT0_S1", "cfg": {"overdue_stage": true}}
+{"set": "warm_r", "seed": 1, "rpr": 0.8439123559972893, "res": 3736, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 43.9, "name": "fixT0_S1", "cfg": {"overdue_stage": true}}
+{"set": "oos", "seed": 0, "rpr": 0.8364580980347865, "res": 3703, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 86.0, "name": "S1S2_200", "cfg": {"overdue_stage": true, "online_later": 200}}
+{"set": "oos", "seed": 1, "rpr": 0.8287779534673594, "res": 3669, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 85.4, "name": "S1S2_200", "cfg": {"overdue_stage": true, "online_later": 200}}
+{"set": "warm_g", "seed": 0, "rpr": 0.8120623447029591, "res": 3595, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 44.5, "name": "S1S2_200", "cfg": {"overdue_stage": true, "online_later": 200}}
+{"set": "warm_g", "seed": 1, "rpr": 0.8079963858143212, "res": 3577, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 44.5, "name": "S1S2_200", "cfg": {"overdue_stage": true, "online_later": 200}}
+{"set": "warm_r", "seed": 0, "rpr": 0.8597244183419923, "res": 3806, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 42.2, "name": "S1S2_200", "cfg": {"overdue_stage": true, "online_later": 200}}
+{"set": "warm_r", "seed": 1, "rpr": 0.8491077479105489, "res": 3759, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 42.1, "name": "S1S2_200", "cfg": {"overdue_stage": true, "online_later": 200}}
+{"set": "oos", "seed": 0, "rpr": 0.8240343347639485, "res": 3648, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 94.2, "name": "S1S2_1000", "cfg": {"overdue_stage": true, "online_later": 1000}}
+{"set": "oos", "seed": 1, "rpr": 0.8240343347639485, "res": 3648, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 93.9, "name": "S1S2_1000", "cfg": {"overdue_stage": true, "online_later": 1000}}
+{"set": "warm_g", "seed": 0, "rpr": 0.8136435509374295, "res": 3602, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 49.4, "name": "S1S2_1000", "cfg": {"overdue_stage": true, "online_later": 1000}}
+{"set": "warm_g", "seed": 1, "rpr": 0.8179353964309917, "res": 3621, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 50.1, "name": "S1S2_1000", "cfg": {"overdue_stage": true, "online_later": 1000}}
+{"set": "warm_r", "seed": 0, "rpr": 0.8509148407499435, "res": 3767, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 46.8, "name": "S1S2_1000", "cfg": {"overdue_stage": true, "online_later": 1000}}
+{"set": "warm_r", "seed": 1, "rpr": 0.8486559747007002, "res": 3757, "n": 4427, "viol": 0, "err": 0, "fallbacks": 0, "sec": 46.7, "name": "S1S2_1000", "cfg": {"overdue_stage": true, "online_later": 1000}}
+{"set": "warm_g13", "seed": 3, "rpr": 0.7546308724832215, "res": 2811, "n": 3725, "viol": 0, "err": 0, "fallbacks": 0, "sec": 20.3, "name": "default_check", "cfg": {}}
+{"set": "warm_g13", "seed": 3, "rpr": 0.7546308724832215, "res": 2811, "n": 3725, "viol": 0, "err": 0, "fallbacks": 0, "sec": 51.5, "name": "default_check2", "cfg": {}}
+{"set": "warm_g13", "seed": 3, "rpr": 0.7530201342281879, "res": 2805, "n": 3725, "viol": 0, "err": 0, "fallbacks": 0, "sec": 20.9, "name": "default_check3", "cfg": {}}

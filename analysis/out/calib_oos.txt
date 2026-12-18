@@ -1,0 +1,47 @@
+oos: 0.5955  pairs under chosen slots: 22079
+
+predicted decile -> mean predicted / observed (n)
+  0.0-0.1: 0.036 / 0.080  (n=10544)
+  0.1-0.2: 0.136 / 0.153  (n=4060)
+  0.2-0.3: 0.255 / 0.253  (n=4785)
+  0.3-0.4: 0.342 / 0.325  (n=1962)
+  0.4-0.5: 0.437 / 0.468  (n=436)
+  0.5-0.6: 0.569 / 0.594  (n=256)
+  0.6-0.7: 0.630 / 0.781  (n=32)
+  0.7-0.8: 0.718 / 1.000  (n=4)
+
+by b_origin: predicted / observed (n)  [ratio]
+  initial  0.138 / 0.166  (n=12894)  [1.20]
+  placed   0.152 / 0.169  (n=9185)  [1.11]
+
+by same_vessel: predicted / observed (n)  [ratio]
+  False    0.131 / 0.155  (n=19592)  [1.18]
+  True     0.244 / 0.261  (n=2487)  [1.07]
+
+by b_rem: predicted / observed (n)  [ratio]
+  0        0.119 / 0.147  (n=5030)  [1.23]
+  1        0.163 / 0.170  (n=7082)  [1.04]
+  2        0.228 / 0.247  (n=4166)  [1.08]
+  3        0.301 / 0.308  (n=647)  [1.02]
+  none     0.054 / 0.102  (n=5154)  [1.88]
+
+by b_stage: predicted / observed (n)  [ratio]
+  0        0.160 / 0.190  (n=9020)  [1.19]
+  1        0.133 / 0.151  (n=13059)  [1.14]
+
+by x_ghost: predicted / observed (n)  [ratio]
+  False    0.145 / 0.164  (n=19812)  [1.13]
+  True     0.134 / 0.197  (n=2267)  [1.47]
+
+by height: predicted / observed (n)  [ratio]
+  1        0.204 / 0.222  (n=1026)  [1.09]
+  2        0.160 / 0.181  (n=8697)  [1.13]
+  3        0.141 / 0.166  (n=9311)  [1.17]
+  4        0.085 / 0.114  (n=3045)  [1.34]
+
+by window: predicted / observed (n)  [ratio]
+  <48h     0.007 / 0.033  (n=1969)  [5.03]
+  <7d      0.086 / 0.107  (n=4517)  [1.25]
+  >=7d     0.178 / 0.202  (n=15593)  [1.13]
+
+TOTAL predicted 3181 vs observed 3693 direct 'b first' events

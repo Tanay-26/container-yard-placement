@@ -1,0 +1,2 @@
+{'set': 'warm_g13', 'seed': 3, 'rpr': 0.7546308724832215, 'res': 2811, 'n': 3725, 'viol': 0, 'err': 0, 'fallbacks': 0, 'sec': 51.5}
+default_check2 warm_g13: mean 0.7546 over 1

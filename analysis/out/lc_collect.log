@@ -1,0 +1,5 @@
+warm_g policy 0.7739 {'decisions': 1509, 'rows': 45270, 'yty': 14510.599999998469, 'label_mean': 0.4443560857079758}
+warm_r policy 0.8066 {'decisions': 1509, 'rows': 45270, 'yty': 12552.599999998854, 'label_mean': 0.41952728075988616}
+warm_g7 policy 0.8097 {'decisions': 2671, 'rows': 80130, 'yty': 26788.46666666983, 'label_mean': 0.521153126169972}
+warm_g13 policy 0.7530 {'decisions': 1128, 'rows': 33840, 'yty': 9448.566666666526, 'label_mean': 0.3957151300236416}
+oos policy 0.5955 {'decisions': 1509, 'rows': 45270, 'yty': 14315.43333333213, 'label_mean': 0.40284956925116155}

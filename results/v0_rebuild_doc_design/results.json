@@ -1,0 +1,20 @@
+{
+  "total_events": 19508,
+  "placement_events": 9861,
+  "retrieval_events": 9647,
+  "total_reshuffles": 6205,
+  "reshuffles_per_retrieval": 0.6432,
+  "reshuffle_percentage": 39.15,
+  "max_reshuffles_single": 4,
+  "retrievals_with_reshuffles": 3777,
+  "hard_constraint_violations": 0,
+  "placement_failures": 0,
+  "errors": 0,
+  "final_yard_count": 5985,
+  "elapsed_sec": 59.78,
+  "score_reshuffles": 6.7,
+  "score_violations": 10.0,
+  "quantitative_score": 16.7,
+  "strategy": "solution.my_strategy.MyStrategy",
+  "data_dir": "data/test"
+}

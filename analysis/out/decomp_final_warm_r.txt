@@ -1,0 +1,7 @@
+warm_r: reshuffles 3571  per retrieval 0.8066
+  init_on_init     2099  58.8%
+  direct            748  20.9%
+  relocated         724  20.3%
+  by blocker origin: {('init', 'init_on_init'): 2099, ('placed', 'direct'): 741, ('init', 'relocated'): 595, ('placed', 'relocated'): 128, ('ghost', 'direct'): 7, ('ghost', 'relocated'): 1}
+  direct blockers' fate (in this replay): {'stay': 624, 'LOAD': 68, 'TRUCK_DLVR': 56}
+  relocated blockers: {'new pair (landed on a new stack)': 397, 'old pair (was already above it)': 327}

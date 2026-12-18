@@ -1,0 +1,10 @@
+iter 0: best this iter 0.8187 {'oos': 0.7808899932234018, 'warm_g': 0.8154506437768241, 'warm_r': 0.8468488818613056, 'warm_g7': 0.8427708569271423, 'warm_g13': 0.8075167785234899}  (start cfg 0.8268) overall best 0.8187
+   mu {'alpha_old': 0.334, 'alpha_fresh': 0.461, 'w_gap': 0.24, 'w_height': 0.005, 'w_same': 0.003, 'tail': 0.309, 'short_h': 78.537}
+iter 1: best this iter 0.8187 {'oos': 0.7808899932234018, 'warm_g': 0.8154506437768241, 'warm_r': 0.8468488818613056, 'warm_g7': 0.8427708569271423, 'warm_g13': 0.8075167785234899}  (start cfg 0.8187) overall best 0.8187
+   mu {'alpha_old': 0.341, 'alpha_fresh': 0.402, 'w_gap': 0.261, 'w_height': 0.005, 'w_same': 0.007, 'tail': 0.333, 'short_h': 50.951}
+iter 2: best this iter 0.8142 {'oos': 0.7788570137790829, 'warm_g': 0.817483623221143, 'warm_r': 0.8475265416760787, 'warm_g7': 0.8293695734239336, 'warm_g13': 0.7978523489932886}  (start cfg 0.8187) overall best 0.8142
+   mu {'alpha_old': 0.324, 'alpha_fresh': 0.336, 'w_gap': 0.249, 'w_height': 0.001, 'w_same': -0.007, 'tail': 0.349, 'short_h': 39.916}
+iter 3: best this iter 0.8104 {'oos': 0.7826970860627964, 'warm_g': 0.8073187259995482, 'warm_r': 0.8409758301332732, 'warm_g7': 0.8342770856927142, 'warm_g13': 0.7865771812080536}  (start cfg 0.8142) overall best 0.8104
+   mu {'alpha_old': 0.318, 'alpha_fresh': 0.269, 'w_gap': 0.235, 'w_height': -0.009, 'w_same': -0.036, 'tail': 0.321, 'short_h': 39.699}
+/opt/homebrew/Cellar/python@3.14/3.14.2_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/resource_tracker.py:396: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown: {'/mp-bwnniz7v', '/mp-ufvl5_6n', '/mp-furd48bo', '/mp-mlnq6umh', '/mp-yv33ip6o', '/mp-fqrqdj11'}
+  warnings.warn(

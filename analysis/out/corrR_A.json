@@ -1,0 +1,54 @@
+{
+ "features": [
+  "sum_ps",
+  "sum_pl",
+  "max_p",
+  "top_p",
+  "n_init",
+  "n_ghost",
+  "height",
+  "gap",
+  "same",
+  "reloc",
+  "block_fill",
+  "empty",
+  "xghost_x_p",
+  "xlast_x_p",
+  "xsoon_x_p"
+ ],
+ "weights": [
+  1.806618350387863,
+  0.6441546731680626,
+  -0.18307541199935276,
+  0.02659400325548859,
+  0.0368396288639298,
+  -0.0017092249030821027,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.02476980449243634,
+  -0.27929966938874756,
+  0.4664339824405998
+ ],
+ "train_sets": [
+  "warm_g7",
+  "warm_r",
+  "oos"
+ ],
+ "ridge": 0.01,
+ "rows": 170670,
+ "only": [
+  "sum_ps",
+  "sum_pl",
+  "max_p",
+  "top_p",
+  "n_init",
+  "n_ghost",
+  "xghost_x_p",
+  "xlast_x_p",
+  "xsoon_x_p"
+ ]
+}

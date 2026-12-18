@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+# check sets are rebuilt by `python3 -m analysis.evalkit build`
+analysis/out/warm_g/
+analysis/out/warm_r/
+analysis/out/warm_g7/
+analysis/out/warm_g13/
